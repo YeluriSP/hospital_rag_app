@@ -1,0 +1,12 @@
+langchain
+langgraph
+chromadb
+sentence-transformers
+streamlit
+firebase-admin
+python-dotenv
+pandas
+sqlite-utils
+requests
+pdfplumber
+python-docx
